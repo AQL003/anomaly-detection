@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+data/secom.data
+data/secom_labels.data
+data/secom.names
